@@ -9,7 +9,7 @@
 
     <groupId>uk.gov.moj.cpp.notification.notify</groupId>
     <artifactId>notificationnotify</artifactId>
-    <version>25.104.51-CHD-2208-SNAPSHOT</version>
+    <version>25.104.52-CHD-2208-SNAPSHOT</version>
     <packaging>pom</packaging>
 
 
