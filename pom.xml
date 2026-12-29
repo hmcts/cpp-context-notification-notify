@@ -12,7 +12,6 @@
     <version>25.104.51-SNAPSHOT</version>
     <packaging>pom</packaging>
 
-
     <name>notificationnotify</name>
 
     <properties>
@@ -40,6 +39,7 @@
         <module>notificationnotify-event-sources</module>
         <module>notificationnotify-healthchecks</module>
     </modules>
+
 
     <build>
         <plugins>
